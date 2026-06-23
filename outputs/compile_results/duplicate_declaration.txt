@@ -1,0 +1,9 @@
+Compilation report for: samples\invalid\duplicate_declaration.quest
+Target Java class     : DuplicateDeclaration
+------------------------------------------------------------
+PHASE 1  Lexical analysis : OK (23 tokens)
+PHASE 2  Syntax analysis  : OK
+PHASE 3  Semantic analysis: FAILED
+   - Semantic error (line 8): duplicate declaration of variable 'aa1'
+------------------------------------------------------------
+RESULT: COMPILATION FAILED

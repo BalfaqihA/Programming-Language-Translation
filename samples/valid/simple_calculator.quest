@@ -1,0 +1,27 @@
+HERO Sulaiman BADGE 1211305566
+NOTE ---------------------------------------------------------------
+NOTE Simple Calculator: read two numbers and show the four results.
+NOTE Demonstrates: ASK input, assignment, arithmetic, SAY output,
+NOTE relational operator and a DECIDE / OTHERWISE decision.
+NOTE ---------------------------------------------------------------
+STAT aa1, bb1, cc1
+
+ASK "Enter the first number: ", aa1
+ASK "Enter the second number: ", bb1
+
+cc1 = aa1 + bb1
+SAY "Sum        = " & cc1
+
+cc1 = aa1 - bb1
+SAY "Difference = " & cc1
+
+cc1 = aa1 * bb1
+SAY "Product    = " & cc1
+
+DECIDE bb1 <> 0
+  cc1 = aa1 / bb1
+  SAY "Quotient   = " & cc1
+OTHERWISE
+  SAY "Quotient   = cannot divide by zero"
+ENDDECIDE
+THEEND

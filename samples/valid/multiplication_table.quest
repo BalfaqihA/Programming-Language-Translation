@@ -1,0 +1,19 @@
+HERO Ahmed BADGE 1221304386
+NOTE ---------------------------------------------------------------
+NOTE Multiplication Table Generator.
+NOTE Demonstrates: ASK input, a JOURNEY counting loop, a manual
+NOTE counter, arithmetic and text-and-number concatenation in SAY.
+NOTE ---------------------------------------------------------------
+STAT nn1, ii1, rr1
+
+ASK "Enter a number for its times table: ", nn1
+
+ii1 = 0
+JOURNEY FROM 1 TO 10
+  ii1 = ii1 + 1
+  rr1 = nn1 * ii1
+  SAY nn1 & " x " & ii1 & " = " & rr1
+ENDJOURNEY
+
+SAY "End of table."
+THEEND

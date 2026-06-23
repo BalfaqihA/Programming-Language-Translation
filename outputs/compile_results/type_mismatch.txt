@@ -1,0 +1,9 @@
+Compilation report for: samples\invalid\type_mismatch.quest
+Target Java class     : TypeMismatch
+------------------------------------------------------------
+PHASE 1  Lexical analysis : OK (19 tokens)
+PHASE 2  Syntax analysis  : OK
+PHASE 3  Semantic analysis: FAILED
+   - Semantic error (line 12): type mismatch: text variable 'nm$' cannot be used in a numeric expression
+------------------------------------------------------------
+RESULT: COMPILATION FAILED

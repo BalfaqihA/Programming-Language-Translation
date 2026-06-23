@@ -1,0 +1,14 @@
+HERO Sulaiman
+NOTE ---------------------------------------------------------------
+NOTE INVALID PROGRAM 1: lexical errors (invalid tokens).
+NOTE   - '@' is not a character of QuestLang.
+NOTE   - 'aa12' is not a valid identifier (numeric ids are 2 letters
+NOTE     followed by exactly ONE digit, e.g. aa1).
+NOTE Expected: the LEXICAL ANALYSER reports these errors.
+NOTE ---------------------------------------------------------------
+STAT aa1, bb1
+
+aa1 = 5 @ 3
+bb1 = aa12 + 1
+SAY "done"
+THEEND

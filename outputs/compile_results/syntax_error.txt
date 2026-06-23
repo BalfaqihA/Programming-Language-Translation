@@ -1,0 +1,8 @@
+Compilation report for: samples\invalid\syntax_error.quest
+Target Java class     : SyntaxError
+------------------------------------------------------------
+PHASE 1  Lexical analysis : OK (14 tokens)
+PHASE 2  Syntax analysis  : FAILED
+   - Syntax error (line 13): expected 'ENDDECIDE' but found 'THEEND' [found 'THEEND']
+------------------------------------------------------------
+RESULT: COMPILATION FAILED

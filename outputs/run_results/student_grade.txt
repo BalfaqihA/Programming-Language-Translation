@@ -1,0 +1,8 @@
+Execution result of generated program: StudentGrade.java
+Source QuestLang program: samples\valid\student_grade.quest
+Run command: java StudentGrade < samples\inputs\student_grade.txt
+============================================================
+PROGRAM OUTPUT:
+------------------------------------------------------------
+Enter the student mark (0-100): Grade  = B
+Status = PASS

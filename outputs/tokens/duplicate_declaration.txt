@@ -1,0 +1,28 @@
+TOKENS produced by the QuestLang scanner
+========================================
+Ln   Col  Type      Lexeme
+------------------------------------------------
+1    1    KEYWORD   'HERO'
+1    6    NAME      'Khaled'
+7    1    KEYWORD   'STAT'
+7    6    NUM_ID    'aa1'
+7    9    SYMBOL    ','
+7    11   NUM_ID    'bb1'
+8    1    KEYWORD   'STAT'
+8    6    NUM_ID    'aa1'
+10   1    NUM_ID    'aa1'
+10   5    OPERATOR  '='
+10   7    NUMBER    '1'
+11   1    NUM_ID    'bb1'
+11   5    OPERATOR  '='
+11   7    NUMBER    '2'
+12   1    KEYWORD   'SAY'
+12   5    STRING    'aa1='
+12   12   OPERATOR  '&'
+12   14   NUM_ID    'aa1'
+12   18   OPERATOR  '&'
+12   20   STRING    ' bb1='
+12   28   OPERATOR  '&'
+12   30   NUM_ID    'bb1'
+13   1    KEYWORD   'THEEND'
+14   1    EOF       '<EOF>'

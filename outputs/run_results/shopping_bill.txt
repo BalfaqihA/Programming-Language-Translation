@@ -1,0 +1,10 @@
+Execution result of generated program: ShoppingBill.java
+Source QuestLang program: samples\valid\shopping_bill.quest
+Run command: java ShoppingBill < samples\inputs\shopping_bill.txt
+============================================================
+PROGRAM OUTPUT:
+------------------------------------------------------------
+How many items are you buying? Enter the price of the item: Enter the price of the item: Enter the price of the item: Subtotal     = 125
+Discount 10% = 12.5
+Total to pay = 112.5
+Thank you for shopping with QuestMart!

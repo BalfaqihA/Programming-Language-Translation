@@ -1,0 +1,13 @@
+HERO Ahmed
+NOTE ---------------------------------------------------------------
+NOTE INVALID PROGRAM 5: syntax error.
+NOTE   The DECIDE block is never closed with ENDDECIDE before THEEND.
+NOTE Expected: the SYNTAX ANALYSER (parser) reports a syntax error
+NOTE with a line number.
+NOTE ---------------------------------------------------------------
+STAT aa1
+
+aa1 = 5
+DECIDE aa1 > 0
+  SAY "positive"
+THEEND

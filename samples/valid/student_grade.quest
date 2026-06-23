@@ -1,0 +1,37 @@
+HERO Khaled
+NOTE ---------------------------------------------------------------
+NOTE Student Grade Checker.
+NOTE Demonstrates: ASK input, nested DECIDE / OTHERWISE decisions,
+NOTE text assignment, logical AND and relational conditions.
+NOTE ---------------------------------------------------------------
+STAT mk1
+TALE gr$
+
+ASK "Enter the student mark (0-100): ", mk1
+
+DECIDE mk1 >= 90
+  gr$ = "A"
+OTHERWISE
+  DECIDE mk1 >= 80
+    gr$ = "B"
+  OTHERWISE
+    DECIDE mk1 >= 70
+      gr$ = "C"
+    OTHERWISE
+      DECIDE mk1 >= 50
+        gr$ = "D"
+      OTHERWISE
+        gr$ = "F"
+      ENDDECIDE
+    ENDDECIDE
+  ENDDECIDE
+ENDDECIDE
+
+SAY "Grade  = " & gr$
+
+DECIDE mk1 >= 50 AND mk1 <= 100
+  SAY "Status = PASS"
+OTHERWISE
+  SAY "Status = FAIL"
+ENDDECIDE
+THEEND

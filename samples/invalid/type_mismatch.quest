@@ -1,0 +1,14 @@
+HERO Sulaiman
+NOTE ---------------------------------------------------------------
+NOTE INVALID PROGRAM 4: STAT / TALE type mismatch.
+NOTE   'nm$' is a TALE (text) variable, so it may not be used inside a
+NOTE   numeric expression assigned to the STAT variable 'aa1'.
+NOTE Expected: the SEMANTIC ANALYSER reports a type mismatch.
+NOTE ---------------------------------------------------------------
+STAT aa1
+TALE nm$
+
+nm$ = "Hero"
+aa1 = nm$ + 1
+SAY "Value = " & aa1
+THEEND

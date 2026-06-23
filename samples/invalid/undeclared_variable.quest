@@ -1,0 +1,12 @@
+HERO Ahmed
+NOTE ---------------------------------------------------------------
+NOTE INVALID PROGRAM 2: use of an undeclared variable.
+NOTE   'bb1' is never declared with STAT, but it is assigned and used.
+NOTE Expected: the SEMANTIC ANALYSER reports 'undeclared variable bb1'.
+NOTE ---------------------------------------------------------------
+STAT aa1
+
+aa1 = 10
+bb1 = aa1 + 5
+SAY "Value = " & bb1
+THEEND

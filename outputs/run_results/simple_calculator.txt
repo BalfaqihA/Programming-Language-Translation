@@ -1,0 +1,10 @@
+Execution result of generated program: SimpleCalculator.java
+Source QuestLang program: samples\valid\simple_calculator.quest
+Run command: java SimpleCalculator < samples\inputs\simple_calculator.txt
+============================================================
+PROGRAM OUTPUT:
+------------------------------------------------------------
+Enter the first number: Enter the second number: Sum        = 16
+Difference = 8
+Product    = 48
+Quotient   = 3

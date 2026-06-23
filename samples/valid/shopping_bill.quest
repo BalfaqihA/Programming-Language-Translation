@@ -1,0 +1,35 @@
+HERO Ahmed
+NOTE ---------------------------------------------------------------
+NOTE Shopping Bill Calculator.
+NOTE Demonstrates: ASK input, a GRIND count-controlled loop, running
+NOTE total accumulation, a decimal literal, a DECIDE discount rule
+NOTE and a text variable.
+NOTE ---------------------------------------------------------------
+STAT nn1, ii1, pr1, tt1, dd1
+TALE ms$
+
+ms$ = "Thank you for shopping with QuestMart!"
+tt1 = 0
+ii1 = 0
+
+ASK "How many items are you buying? ", nn1
+
+GRIND nn1 TIMES
+  ii1 = ii1 + 1
+  ASK "Enter the price of the item: ", pr1
+  tt1 = tt1 + pr1
+ENDGRIND
+
+SAY "Subtotal     = " & tt1
+
+DECIDE tt1 >= 100
+  dd1 = tt1 * 0.1
+  SAY "Discount 10% = " & dd1
+  tt1 = tt1 - dd1
+OTHERWISE
+  SAY "Discount 10% = 0 (spend 100 or more to qualify)"
+ENDDECIDE
+
+SAY "Total to pay = " & tt1
+SAY ms$
+THEEND

@@ -1,0 +1,23 @@
+Execution result of generated program: HeroAdventure.java
+Source QuestLang program: samples\valid\hero_adventure.quest
+Run command: java HeroAdventure < samples\inputs\hero_adventure.txt
+============================================================
+PROGRAM OUTPUT:
+------------------------------------------------------------
+************
+===  QUEST  STATS  ===
+************
+Name: Aragorn
+Square root of 16 = 4
+Bigger of 16 and 9 = 16
+You rolled a dice: 6
+Before trade: aa1=3 bb1=8
+After  trade: aa1=8 bb1=3
+Countdown: 3
+Countdown: 2
+Countdown: 1
+Dice says: lucky six!
+*
+**
+***
+****

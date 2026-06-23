@@ -1,0 +1,8 @@
+Compilation report for: samples\invalid\invalid_token.quest
+Target Java class     : InvalidToken
+------------------------------------------------------------
+PHASE 1  Lexical analysis : FAILED
+   - Lexical error (line 11, col 9): Invalid character '@'
+   - Lexical error (line 12, col 7): Invalid identifier 'aa12'. Numeric ids are 2 letters + 1 digit (e.g. aa1); text ids are 2 letters + '$' (e.g. aa$).
+------------------------------------------------------------
+RESULT: COMPILATION FAILED

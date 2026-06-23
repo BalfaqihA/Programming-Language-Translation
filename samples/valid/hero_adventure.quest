@@ -1,0 +1,53 @@
+HERO Sulaiman BADGE 7
+NOTE ---------------------------------------------------------------
+NOTE Bonus showcase program (no input needed).
+NOTE Demonstrates the richer QuestLang features: a DEFINE TRICK block
+NOTE called with PERFORM, DRAW shapes, built-in functions (ROOT,
+NOTE BIGGER, LUCK), TRADE swap, a GRIND ... UNTIL loop and a CHOOSE.
+NOTE ---------------------------------------------------------------
+STAT aa1, bb1, cc1, hp1
+TALE nm$
+
+DEFINE TRICK banner
+  DRAW STAR 12
+  SAY "===  QUEST  STATS  ==="
+  DRAW STAR 12
+ENDTRICK
+
+nm$ = "Aragorn"
+PERFORM banner
+SAY "Name: " & nm$
+
+aa1 = 16
+bb1 = 9
+cc1 = ROOT(aa1)
+SAY "Square root of " & aa1 & " = " & cc1
+SAY "Bigger of " & aa1 & " and " & bb1 & " = " & BIGGER(aa1, bb1)
+
+hp1 = LUCK(1, 6)
+SAY "You rolled a dice: " & hp1
+
+NOTE swap two values with TRADE
+aa1 = 3
+bb1 = 8
+SAY "Before trade: aa1=" & aa1 & " bb1=" & bb1
+TRADE aa1, bb1
+SAY "After  trade: aa1=" & aa1 & " bb1=" & bb1
+
+NOTE count down with a condition-controlled loop
+cc1 = 3
+GRIND
+  SAY "Countdown: " & cc1
+  cc1 = cc1 - 1
+UNTIL cc1 < 1
+
+NOTE multi-way selection on the dice roll
+CHOOSE hp1
+  OPTION 1: SAY "Dice says: a lonely one."
+  OPTION 6: SAY "Dice says: lucky six!"
+OTHERWISE
+  SAY "Dice says: a fine roll."
+ENDCHOOSE
+
+DRAW TRIANGLE 4
+THEEND

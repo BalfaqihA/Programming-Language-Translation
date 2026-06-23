@@ -1,0 +1,10 @@
+Compilation report for: samples\invalid\undeclared_variable.quest
+Target Java class     : UndeclaredVariable
+------------------------------------------------------------
+PHASE 1  Lexical analysis : OK (17 tokens)
+PHASE 2  Syntax analysis  : OK
+PHASE 3  Semantic analysis: FAILED
+   - Semantic error (line 10): use of undeclared variable 'bb1'
+   - Semantic error (line 11): use of undeclared variable 'bb1'
+------------------------------------------------------------
+RESULT: COMPILATION FAILED

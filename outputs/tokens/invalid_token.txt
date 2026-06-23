@@ -1,0 +1,28 @@
+TOKENS produced by the QuestLang scanner
+========================================
+Ln   Col  Type      Lexeme
+------------------------------------------------
+1    1    KEYWORD   'HERO'
+1    6    NAME      'Sulaiman'
+9    1    KEYWORD   'STAT'
+9    6    NUM_ID    'aa1'
+9    9    SYMBOL    ','
+9    11   NUM_ID    'bb1'
+11   1    NUM_ID    'aa1'
+11   5    OPERATOR  '='
+11   7    NUMBER    '5'
+11   9    INVALID   '@'
+11   11   NUMBER    '3'
+12   1    NUM_ID    'bb1'
+12   5    OPERATOR  '='
+12   7    INVALID   'aa12'
+12   12   OPERATOR  '+'
+12   14   NUMBER    '1'
+13   1    KEYWORD   'SAY'
+13   5    STRING    'done'
+14   1    KEYWORD   'THEEND'
+15   1    EOF       '<EOF>'
+
+LEXICAL ERRORS:
+  - Lexical error (line 11, col 9): Invalid character '@'
+  - Lexical error (line 12, col 7): Invalid identifier 'aa12'. Numeric ids are 2 letters + 1 digit (e.g. aa1); text ids are 2 letters + '$' (e.g. aa$).

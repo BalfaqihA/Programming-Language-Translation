@@ -1,0 +1,9 @@
+Compilation report for: samples\valid\student_grade.quest
+Target Java class     : StudentGrade
+------------------------------------------------------------
+PHASE 1  Lexical analysis : OK (68 tokens)
+PHASE 2  Syntax analysis  : OK
+PHASE 3  Semantic analysis: OK
+PHASE 4  Code generation  : OK -> outputs\generated_java\StudentGrade.java
+------------------------------------------------------------
+RESULT: COMPILATION SUCCESSFUL

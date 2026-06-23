@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Standard NetBeans Java SE (Ant) project build file.
+     When this project is opened in NetBeans, the IDE automatically
+     (re)generates nbproject/build-impl.xml, which this file imports.
+     You can then build/run normally with the IDE's green Run button. -->
+<project name="QuestLangCompiler" default="default" basedir=".">
+    <description>Builds, tests, and runs the project QuestLangCompiler.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>

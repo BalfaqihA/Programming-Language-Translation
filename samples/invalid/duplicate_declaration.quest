@@ -1,0 +1,13 @@
+HERO Khaled
+NOTE ---------------------------------------------------------------
+NOTE INVALID PROGRAM 3: duplicate declaration.
+NOTE   'aa1' is declared twice.
+NOTE Expected: the SEMANTIC ANALYSER reports a duplicate declaration.
+NOTE ---------------------------------------------------------------
+STAT aa1, bb1
+STAT aa1
+
+aa1 = 1
+bb1 = 2
+SAY "aa1=" & aa1 & " bb1=" & bb1
+THEEND
